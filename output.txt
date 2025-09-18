@@ -1,0 +1,33 @@
+--- Banking System ---
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Exit
+Enter choice: 1
+Enter amount to deposit: 500
+Deposited: 500.0
+
+--- Banking System ---
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Exit
+Enter choice: 2
+Enter amount to withdraw: 300
+Withdrawn: 300.0
+
+--- Banking System ---
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Exit
+Enter choice: 3
+Current Balance: 1200.0
+
+--- Banking System ---
+1. Deposit
+2. Withdraw
+3. Check Balance
+4. Exit
+Enter choice: 4
+Thank you for using Banking System!
